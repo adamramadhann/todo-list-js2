@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="w-screen h-screen bg-blue-300 p-10" >
+    <div class="w-[500px] py-10 bg-white rounded-md mx-auto flex flex-col items-center gap-10" >
+        <h1 class="text-center text-3xl font-bold text-gray-700">Todo List</h1>
+        <div>
+            <input type="text" id="input-todo" placeholder="masukan list nama barang" class="p-2 border border-gray-400 rounded-md" >
+            <button 
+                class="p-2 border border-gray-400 rounded-md hover:cursor-pointer bg-gray-200 hover:bg-gray-300"
+                id="btn-tambah-todo" 
+            >
+                Tambah
+            </button>
+        </div>
+        <ul class="w-[350px] space-y-3" id="list-todo">
+            <li class="flex items-center justify-between w-full p-3 bg-gray-200 rounded-md" >
+                <span class="">tembakau</span>
+                <div>
+                    <button 
+                        class="p-2 border border-gray-400 rounded-md text-sm bg-green-200 hover:bg-green-300 hover:cursor-pointer" 
+                        id=""
+                    >
+                        ⭕️
+                    </button>
+                    <button
+                        class="p-2 border border-gray-400 rounded-md text-sm bg-red-200 hover:bg-red-300 hover:cursor-pointer" 
+                    >
+                        ❌
+                    </button>
+                </div>
+            </li>
+        </ul>
+    </div>
+    <script src="/main.js" ></script>
+</body>
+</html>
